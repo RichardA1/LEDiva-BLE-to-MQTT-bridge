@@ -1,0 +1,30 @@
+# ---- Android / Gradle build output and local machine settings
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/captures/
+android/.idea/
+android/local.properties
+*.iml
+.externalNativeBuild/
+.cxx/
+
+# ---- Signing keys and secrets: never commit these
+*.jks
+*.keystore
+secrets.properties
+
+# ---- Built apps
+*.apk
+*.aab
+
+# ---- Arduino / PlatformIO build output
+firmware/**/build/
+.pio/
+
+# ---- OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
